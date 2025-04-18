@@ -37,22 +37,5 @@ Runs on | Any laptop/PC with Python 3.9+; no GPU or PyTorch required.
 <p><strong>Gradio</strong> – A Python toolkit that turns functions into shareable web apps.</p>
 </li>
 </ul>
-<hr>
-<h2>11&nbsp;·&nbsp;Next steps for contributors</h2>
-<ul>
-<li>
-<p><strong>Improve preprocessing</strong> – e.g. regex for timestamps, colour‑coded display.</p>
-</li>
-<li>
-<p><strong>Add language switch</strong> – load an LLM that can summarise in Spanish, French, …</p>
-</li>
-<li>
-<p><strong>Batch mode</strong> – allow multiple logs =&gt; one CSV of summaries.</p>
-</li>
-<li>
-<p><strong>Unit tests</strong> – use&nbsp;<code inline="">pytest</code> with tiny mock logs to keep confidence high.</p>
-</li>
-</ul>
-<p><strong>Happy hacking!</strong></p></body></html><!--EndFragment-->
 </body>
 </html>
